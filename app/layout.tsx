@@ -65,10 +65,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
-      <html lang="id" className={inter.className}>
-        <body>{children}</body>
-      </html>
-    </ThemeProvider>
+    <html lang="id" className={inter.className} suppressHydrationWarning>
+      <body>
+        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
+          {children}
+        </ThemeProvider>
+      </body>
+    </html>
   );
 }
