@@ -1,18 +1,38 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { DM_Mono, Source_Serif_4, Syne } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
+import { Navbar } from "@/components/Navbar";
+import { CommandPalette } from "@/components/CommandPalette";
+import { Footer } from "@/components/Footer";
+import { site } from "@/lib/data";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
+const syne = Syne({
+  subsets: ["latin"],
+  weight: ["400", "600", "700", "800"],
+  variable: "--font-syne",
+});
+
+const sourceSerif = Source_Serif_4({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  style: ["normal", "italic"],
+  variable: "--font-serif",
+});
+
+const dmMono = DM_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-mono",
+});
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://fardannurhidayat.my.id"),
+  metadataBase: new URL(site.url),
   title: {
-    template: "%s | Fardan Nurhidayat",
-    default: "Fardan Nurhidayat — Full Stack Developer",
+    template: `%s | ${site.name}`,
+    default: `${site.name} — ${site.title}`,
   },
-  description:
-    "Full Stack Developer yang membangun aplikasi web dan mobile dengan Next.js, React, Laravel, Flutter, dan Go. Saat ini merancang REST API dan menerapkan clean architecture, dengan pipeline CI/CD di Docker dan Google Cloud Platform.",
+  description: site.description,
   keywords: [
     "Fardan Nurhidayat",
     "Full Stack Developer",
@@ -21,41 +41,30 @@ export const metadata: Metadata = {
     "Laravel",
     "Flutter",
     "Go",
-    "PHP",
-    "Node.js",
+    "Docker",
+    "Google Cloud Platform",
     "Portfolio",
     "Indonesia",
   ],
-  authors: [{ name: "Fardan Nurhidayat", url: "https://fardannurhidayat.netlify.app/" }],
-  creator: "Fardan Nurhidayat",
-  publisher: "Fardan Nurhidayat",
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
+  publisher: site.name,
   robots: "index, follow",
   openGraph: {
-    title: "Fardan Nurhidayat — Full Stack Developer",
-    description:
-      "Full Stack Developer yang membangun aplikasi web dan mobile dengan Next.js, React, Laravel, Flutter, dan Go.",
-    url: "https://fardannurhidayat.netlify.app/",
-    siteName: "Fardan Nurhidayat",
+    title: `${site.name} — ${site.title}`,
+    description: site.description,
+    url: site.url,
+    siteName: site.name,
     type: "website",
     locale: "id_ID",
-    images: [
-      {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Fardan Nurhidayat — Full Stack Developer",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fardan Nurhidayat — Full Stack Developer",
-    description: "Full Stack Developer yang membangun aplikasi web dan mobile.",
-    images: ["/og-image.jpg"],
-    creator: "@fardannurhidayat",
+    title: `${site.name} — ${site.title}`,
+    description: site.description,
   },
   alternates: {
-    canonical: "https://fardannurhidayat.netlify.app/",
+    canonical: site.url,
   },
 };
 
@@ -65,10 +74,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="id" className={inter.className} suppressHydrationWarning>
-      <body>
-        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
-          {children}
+    <html
+      lang="id"
+      className={`${syne.variable} ${sourceSerif.variable} ${dmMono.variable}`}
+      suppressHydrationWarning
+    >
+      <body className="min-h-screen bg-bg text-body antialiased">
+        <ThemeProvider attribute="data-theme" defaultTheme="system" enableSystem>
+          <Navbar />
+          <CommandPalette />
+          <main>{children}</main>
+          <Footer />
         </ThemeProvider>
       </body>
     </html>

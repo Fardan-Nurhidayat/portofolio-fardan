@@ -1,6 +1,7 @@
-/** @type {import('tailwindcss').Config} */
-const config = {
-  darkMode: "class",
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  darkMode: ["class", '[data-theme="dark"]'],
   content: [
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
@@ -9,27 +10,30 @@ const config = {
   theme: {
     extend: {
       fontFamily: {
-        sans: ["var(--font-inter)", "sans-serif"],
+        syne: ["var(--font-syne)", "sans-serif"],
+        serif: ["var(--font-serif)", "Georgia", "serif"],
+        mono: ["var(--font-mono)", "monospace"],
+        sans: ["var(--font-syne)", "sans-serif"],
       },
       colors: {
-        background: "hsl(var(--background))",
-        foreground: "hsl(var(--foreground))",
-        card: "hsl(var(--card))",
-        "card-foreground": "hsl(var(--card-foreground))",
-        primary: "hsl(var(--primary))",
-        "primary-foreground": "hsl(var(--primary-foreground))",
-        secondary: "hsl(var(--secondary))",
-        "secondary-foreground": "hsl(var(--secondary-foreground))",
-        muted: "hsl(var(--muted))",
-        "muted-foreground": "hsl(var(--muted-foreground))",
-        accent: "hsl(var(--accent))",
-        "accent-foreground": "hsl(var(--accent-foreground))",
-        border: "hsl(var(--border))",
-      },
-      borderRadius: {
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 2px)",
-        sm: "calc(var(--radius) - 4px)",
+        bg: "var(--color-bg)",
+        surface: "var(--color-surface)",
+        "surface-raised": "var(--color-surface-raised)",
+        border: "var(--color-border)",
+        "border-strong": "var(--color-border-strong)",
+        hairline: "var(--color-hairline)",
+        "ink-white": "var(--color-white)",
+        ink: "var(--color-ink)",
+        body: "var(--color-body)",
+        muted: "var(--color-muted)",
+        soft: "var(--color-soft)",
+        faint: "var(--color-faint)",
+        dim: "var(--color-dim)",
+        ghost: "var(--color-ghost)",
+        accent: "var(--color-accent)",
+        "accent-deep": "var(--color-accent-deep)",
+        visitor: "var(--color-visitor)",
+        "visitor-ink": "var(--color-visitor-ink)",
       },
     },
   },
