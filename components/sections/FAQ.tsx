@@ -9,10 +9,10 @@ export default function FAQ() {
   const [openId, setOpenId] = React.useState<string | null>(null);
 
   return (
-    <section id="faq" className="pt-24 pb-32 lg:pt-32 lg:pb-40 bg-muted/30">
+    <section id="faq" className="pt-24 pb-32 lg:pt-36 lg:pb-48 bg-accent/50 dark:bg-accent/30">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center mx-auto max-w-3xl">
-          <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+          <h2 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl text-balance">
             Pertanyaan Umum
           </h2>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">

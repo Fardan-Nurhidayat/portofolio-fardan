@@ -2,15 +2,15 @@
 
 import * as React from "react";
 import { motion } from "framer-motion";
-import { Link as LinkIcon, Github } from "lucide-react";
+import { Github } from "lucide-react";
 import { experience } from "@/lib/data";
 
 export default function Experience() {
   return (
-    <section id="experience" className="pt-24 pb-32 lg:pt-32 lg:pb-40">
+    <section id="experience" className="pt-24 pb-32 lg:pt-36 lg:pb-48">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center mx-auto max-w-3xl">
-          <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+          <h2 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl text-balance">
             Pengalaman
           </h2>
           <p className="mt-6 text-lg leading-8 text-muted-foreground">
@@ -18,7 +18,7 @@ export default function Experience() {
           </p>
         </div>
 
-        <div className="mt-16 space-y-12 max-w-4xl mx-auto">
+        <div className="mt-16 space-y-16 max-w-4xl mx-auto">
           {experience.map((job, i) => (
             <motion.div
               key={i}

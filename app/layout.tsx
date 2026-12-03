@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     default: "Fardan Nurhidayat — Full Stack Developer",
   },
   description:
-    "Full Stack Developer with 1+ year of experience building web and mobile apps with Next.js, React, Laravel, Flutter, and Go. Currently designing REST APIs in Go and cross-platform Flutter apps using clean architecture, with CI/CD pipelines on Docker and Google Cloud Platform.",
+    "Full Stack Developer yang membangun aplikasi web dan mobile dengan Next.js, React, Laravel, Flutter, dan Go. Saat ini merancang REST API dan menerapkan clean architecture, dengan pipeline CI/CD di Docker dan Google Cloud Platform.",
   keywords: [
     "Fardan Nurhidayat",
     "Full Stack Developer",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Fardan Nurhidayat — Full Stack Developer",
     description:
-      "Full Stack Developer with 1+ year of experience building web and mobile apps with Next.js, React, Laravel, Flutter, and Go.",
+      "Full Stack Developer yang membangun aplikasi web dan mobile dengan Next.js, React, Laravel, Flutter, dan Go.",
     url: "https://fardannurhidayat.netlify.app/",
     siteName: "Fardan Nurhidayat",
     type: "website",
@@ -50,8 +50,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Fardan Nurhidayat — Full Stack Developer",
-    description:
-      "Full Stack Developer with 1+ year of experience building web and mobile apps.",
+    description: "Full Stack Developer yang membangun aplikasi web dan mobile.",
     images: ["/og-image.jpg"],
     creator: "@fardannurhidayat",
   },
@@ -66,7 +65,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <ThemeProvider attribute="class" defaultTheme="light" enableSystem>
+    <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
       <html lang="id" className={inter.className}>
         <body>{children}</body>
       </html>

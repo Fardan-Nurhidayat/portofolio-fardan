@@ -6,48 +6,47 @@ export const site = {
   location: "Kabupaten Tasikmalaya, Indonesia",
   url: "https://fardannurhidayat.netlify.app/",
   description:
-    "Full Stack Developer with 1+ year of experience building web and mobile apps with Next.js, React, Laravel, and Flutter. " +
-    "Currently designs REST APIs in Go and cross-platform Flutter apps using clean architecture, and sets up CI/CD pipelines with Docker.",
+    "Full Stack Developer yang membangun aplikasi web dan mobile dengan Next.js, React, Laravel, Flutter, dan Go. Saat ini merancang REST API dan menerapkan clean architecture, dengan pipeline CI/CD di Docker dan Google Cloud Platform.",
 };
 
 export const bio =
-  "Full stack developer with 1+ year of experience building web and mobile apps with Next.js, React, Laravel, and Flutter. " +
-  "Currently designs REST APIs in Go and cross-platform Flutter apps using clean architecture, and sets up CI/CD pipelines with Docker. " +
-  "Has deployed production systems, including BPW Web Apps on Google Cloud Platform and a stock management system with real-time low-stock alerts.";
+  "Full stack developer yang membangun aplikasi web dan mobile dengan Next.js, React, Laravel, Flutter, dan Go. " +
+  "Saat ini merancang REST API dan aplikasi Flutter lintas platform dengan clean architecture, serta menyiapkan pipeline CI/CD dengan Docker. " +
+  "Telah meluncurkan sistem produksi, termasuk BPW Web Apps di Google Cloud Platform dan sistem manajemen stok dengan peringatan stok rendah secara real-time.";
 
 export const experience = [
   {
     title: "Full Stack Developer",
     company: "PT Maxxima Innovative Engineering",
     start: "Jun 2026",
-    end: "Present",
+    end: "Sekarang",
     location: null,
     description:
-      "Build web apps in Next.js and REST APIs in Go, both structured with clean architecture. Build Flutter mobile apps using clean architecture. " +
-      "Set up CI/CD pipelines for deployment and run web and backend services in Docker. Work through scheduled tasks with teammates and discuss technical risks.",
+      "Membangun aplikasi web dengan Next.js dan REST API dengan Go, keduanya menggunakan clean architecture. Membangun aplikasi mobile Flutter dengan clean architecture. " +
+      "Menyiapkan pipeline CI/CD untuk deployment dan menjalankan layanan web serta backend dalam Docker. Bekerja melalui tugas terjadwal dengan rekan dan membahas risiko teknis.",
     highlights: [
-      "Build web apps in Next.js and REST APIs in Go, both structured with clean architecture.",
-      "Build Flutter mobile apps using clean architecture, with the Dart & Flutter plugin in Antigravity.",
-      "Set up CI/CD pipelines for deployment and run web and backend services in Docker.",
-      "Work through scheduled tasks with teammates and talk through technical risks, such as security issues in packages and deprecated container images.",
-      "Act on product manager feedback on features in progress proactively.",
+      "Membangun aplikasi web Next.js dan REST API Go dengan clean architecture.",
+      "Membangun aplikasi mobile Flutter dengan clean architecture, dengan plugin Dart & Flutter di Antigravity.",
+      "Menyiapkan pipeline CI/CD untuk deployment dan menjalankan layanan web dan backend dalam Docker.",
+      "Bekerja melalui tugas terjadwal dengan rekan dan membahas risiko teknis, seperti masalah keamanan dalam paket dan imagen container yang usang.",
+      "Tanggapi feedback produk manager tentang fitur yang sedang dikerjakan secara proaktif.",
     ],
   },
   {
     title: "Full Stack Developer",
     company: "DraftCoding.ID",
     start: "Aug 2025",
-    end: "Present",
+    end: "Sekarang",
     location: "Remote",
     description:
-      "Led a team of 4 developers that delivered four psychometric test modules (DISC, Time Management, Quarter Life Crisis, Centrality Religious Scale) " +
-      "on a React and Laravel platform serving 1,000+ users. Owned backend architecture and served as the main escalation point for client and production issues.",
+      "Memimpin tim 4 developer yang mengirimkan empat modul tes psikometrik (DISC, Time Management, Quarter Life Crisis, Centrality Religious Scale) " +
+      "pada platform React dan Laravel yang melayani 1.000+ pengguna. Memegang arsitektur backend dan menjadi titik eskalasi utama untuk masalah klien dan produksi.",
     highlights: [
-      "Led a team of 4 developers that delivered four psychometric test modules (DISC, Time Management, Quarter Life Crisis, Centrality Religious Scale) on a React and Laravel platform serving 1,000+ users.",
-      "Owned backend architecture and served as the main escalation point for client and production issues.",
-      "Built RESTful APIs in Laravel for test logic, scoring, and user data across four assessment types.",
-      "Implemented Redux state management across front-end modules, turning UI designs into reusable React components.",
-      "Set code review standards and owned the staging deployment process.",
+      "Memimpin tim 4 developer yang mengirimkan empat modul tes psikometrik (DISC, Time Management, Quarter Life Crisis, Centrality Religious Scale) pada platform React dan Laravel yang melayani 1.000+ pengguna.",
+      "Memegang arsitektur backend dan menjadi titik eskalasi utama untuk masalah klien dan produksi.",
+      "Membangun REST API Laravel untuk logika tes, penilaian, dan data pengguna di empat tipe asesmen.",
+      "Mengimplementasikan manajemen state Redux di seluruh modul front-end, mengubah desain UI menjadi komponen React yang dapat digunakan kembali.",
+      "Menetapkan standar code review dan mengelola proses deployment staging.",
     ],
   },
   {
@@ -57,14 +56,14 @@ export const experience = [
     end: "Apr 2026",
     location: "Kota Sukabumi",
     description:
-      "Cut deployment time by 40% by building a CI/CD pipeline from scratch with Git and automated workflows. " +
-      "Improved page load speed by 35% by resolving N+1 queries with Eager Loading in MySQL and PostgreSQL. " +
-      "Integrated Midtrans and Fontee payment and verification APIs into Laravel web applications.",
+      "Mempercepat waktu deployment 40% dengan membangun pipeline CI/CD dari awal dengan Git dan workflow otomatis. " +
+      "Meningkatkan kecepatan muat halaman 35% dengan mengatasi query N+1 melalui Eager Loading di MySQL dan PostgreSQL. " +
+      "Mengintegrasikan API pembayaran dan verifikasi Midtrans dan Fontee ke dalam aplikasi web Laravel.",
     highlights: [
-      "Cut deployment time by 40% by building a CI/CD pipeline from scratch with Git and automated workflows.",
-      "Improved page load speed by 35% by resolving N+1 queries with Eager Loading in MySQL and PostgreSQL.",
-      "Moved certificate generation to Laravel Queue background jobs, removing user wait times.",
-      "Integrated Midtrans and Fontee payment and verification APIs into Laravel web applications.",
+      "Mempercepat waktu deployment 40% dengan membangun pipeline CI/CD dari awal dengan Git dan workflow otomatis.",
+      "Meningkatkan kecepatan muat halaman 35% dengan mengatasi query N+1 melalui Eager Loading di MySQL dan PostgreSQL.",
+      "Memindahkan pembuatan sertifikat ke pekerjaan latar belakang Laravel Queue, menghilangkan waktu tunggu pengguna.",
+      "Mengintegrasikan API pembayaran dan verifikasi Midtrans dan Fontee ke dalam aplikasi web Laravel.",
     ],
   },
 ];
@@ -72,71 +71,48 @@ export const experience = [
 export const projects = [
   {
     title: "BPW Web Apps",
-    subtitle: "Organizational platform",
+    subtitle: "Platform organisasi",
     start: "05/2026",
-    end: "Present",
+    end: "Sekarang",
     link: "https://permikomnas-jateng.my.id/",
     description:
-      "Deployed a full-stack platform on Google Cloud Platform with Docker, serving 50+ users. " +
-      "Built a React frontend with React Router and TanStack Query, and an Express.js backend with Supabase for authentication, PostgreSQL, and file storage.",
+      "Platform full-stack yang di-deploy di Google Cloud Platform dengan Docker, melayani 50+ pengguna. " +
+      "Frontend React dengan React Router dan TanStack Query, backend Express.js dengan Supabase untuk autentikasi, PostgreSQL, dan penyimpanan berkas.",
     highlights: [
-      "Deployed a full-stack platform on Google Cloud Platform with Docker, serving 50+ users.",
-      "Built a React frontend with React Router and TanStack Query, and an Express.js backend with Supabase for authentication, PostgreSQL, and file storage.",
+      "Di-deploy di Google Cloud Platform dengan Docker, melayani 50+ pengguna.",
+      "Frontend React dengan React Router dan TanStack Query, backend Express.js dengan Supabase untuk autentikasi, PostgreSQL, dan penyimpanan berkas.",
     ],
   },
   {
     title: "Inventory System Inti Jaya Motor",
-    subtitle: "Inventory management for a motorcycle parts shop",
+    subtitle: "Manajemen inventaris untuk bengkel sepeda motor",
     start: "05/2026",
-    end: "Present",
+    end: "Sekarang",
     link: null,
     description:
-      "Built an inventory system with Laravel and Filament for a 10-user shop, covering purchasing, stock input, and component tracking. " +
-      "Automated QR code and barcode generation with Laravel Jobs. Implemented real-time low-stock alerts using Firebase Cloud Messaging with Laravel Events and Listeners.",
+      "Sistem inventaris dengan Laravel dan Filament untuk bengkel 10 pengguna, mencakup pembelian, input stok, dan pelacakan komponen. " +
+      "Otomatisasi pembuatan QR code dan barcode dengan Laravel Jobs. Peringatan stok rendah real-time menggunakan Firebase Cloud Messaging dengan Laravel Events dan Listeners.",
     highlights: [
-      "Built an inventory system with Laravel and Filament for a 10-user shop, covering purchasing, stock input, and component tracking.",
-      "Automated QR code and barcode generation with Laravel Jobs.",
-      "Implemented real-time low-stock alerts using Firebase Cloud Messaging with Laravel Events and Listeners.",
+      "Sistem inventaris dengan Laravel dan Filament untuk bengkel 10 pengguna, mencakup pembelian, input stok, dan pelacakan komponen.",
+      "Otomatisasi pembuatan QR code dan barcode dengan Laravel Jobs.",
+      "Peringatan stok rendah real-time menggunakan Firebase Cloud Messaging dengan Laravel Events dan Listeners.",
     ],
   },
 ];
 
 export const education = [
   {
-    degree: "Diploma 3, Informatics Engineering",
+    degree: "Diploma 3, Teknik Informatika",
     institution: "Politeknik Negeri Cilacap",
     end: "2025",
   },
 ];
 
 export const skills = {
-  frontend: [
-    "Next.js",
-    "React.js",
-    "Flutter",
-    "Redux",
-    "TanStack Query",
-    "JavaScript",
-    "Tailwind CSS",
-    "Livewire",
-  ],
-  backend: [
-    "Laravel",
-    "Go",
-    "PHP",
-    "Express.js",
-    "Node.js",
-    "RESTful APIs",
-    "Clean architecture",
-  ],
+  frontend: ["Next.js", "React.js", "Flutter", "Redux", "TanStack Query", "JavaScript", "Tailwind CSS", "Livewire"],
+  backend: ["Laravel", "Go", "PHP", "Express.js", "Node.js", "RESTful API", "Clean architecture"],
   database: ["MySQL", "PostgreSQL", "Supabase"],
-  devops: [
-    "Google Cloud Platform",
-    "Docker",
-    "Firebase",
-    "CI/CD",
-    "Git",
-  ],
+  devops: ["Google Cloud Platform", "Docker", "Firebase", "CI/CD", "Git"],
   ai: ["Antigravity (Dart & Flutter plugin)", "Vercel Labs plugin"],
   tools: ["Filament", "Dart"],
 };
@@ -154,19 +130,30 @@ export const languages = [
 
 export const faq = [
   {
-    q: "What does Fardan Nurhidayat do?",
-    a: "Fardan Nurhidayat is a Full Stack Developer with over 1 year of experience building web and mobile apps using Next.js, React, Laravel, Flutter, and Go. He designs REST APIs, builds cross-platform Flutter apps with clean architecture, and sets up CI/CD pipelines with Docker.",
+    q: "Apa yang dilakukan Fardan Nurhidayat?",
+    a: "Fardan Nurhidayat adalah Full Stack Developer dengan lebih dari 1 tahun pengalaman membangun aplikasi web dan mobile menggunakan Next.js, React, Laravel, Flutter, dan Go. Ia merancang REST API, membangun aplikasi Flutter lintas platform dengan clean architecture, dan menyiapkan pipeline CI/CD dengan Docker.",
   },
   {
-    q: "Where is Fardan Nurhidayat based?",
-    a: "He is based in Kabupaten Tasikmalaya, Indonesia, and also works remotely.",
+    q: "Di mana Fardan Nurhidayat bermukim?",
+    a: "Ia bermukim di Kabupaten Tasikmalaya, Indonesia, dan juga bekerja secara remote.",
   },
   {
-    q: "How can I contact Fardan Nurhidayat?",
-    a: "You can reach him by email at fardannurhidayat12@gmail.com or by phone at +62 859-3709-5388.",
+    q: "Bagaimana cara menghubungi Fardan Nurhidayat?",
+    a: "Anda dapat menghubunginya via email di fardannurhidayat12@gmail.com atau telepon di +62 859-3709-5388.",
   },
   {
-    q: "What technologies does Fardan Nurhidayat use?",
-    a: "His stack includes Next.js, React, Flutter, Go, Laravel, PHP, Express.js, Node.js, MySQL, PostgreSQL, Supabase, Google Cloud Platform, Docker, Firebase, Tailwind CSS, and Git.",
+    q: "Teknologi apa yang digunakan Fardan Nurhidayat?",
+    a: "Stack-nya mencakup Next.js, React, Flutter, Go, Laravel, PHP, Express.js, Node.js, MySQL, PostgreSQL, Supabase, Google Cloud Platform, Docker, Firebase, Tailwind CSS, dan Git.",
   },
+];
+
+export const navLinks = [
+  { name: "Beranda", href: "#home" },
+  { name: "Tentang", href: "#about" },
+  { name: "Pengalaman", href: "#experience" },
+  { name: "Proyek", href: "#projects" },
+  { name: "Keterampilan", href: "#skills" },
+  { name: "Pendidikan", href: "#education" },
+  { name: "Sertifikat", href: "#certifications" },
+  { name: "Kontak", href: "#contact" },
 ];

@@ -56,10 +56,10 @@ export default function Contact() {
             </div>
           </div>
 
-          <div className="rounded-xl bg-card border border-border p-8 lg:p-12">
-            <div className="flex items-center gap-4 mb-8">
-              <Github className="w-6 h-6 text-primary" />
-              <span className="text-lg font-bold text-foreground">
+          <div className="rounded-lg border border-border bg-card p-6">
+            <div className="flex items-center gap-4 mb-6">
+              <Github className="w-5 h-5 text-primary" />
+              <span className="text-base font-bold text-foreground">
                 Lihat karya saya di GitHub
               </span>
             </div>
@@ -67,7 +67,7 @@ export default function Contact() {
               href="https://github.com/fardannurhidayat"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-6 py-3 text-sm font-medium text-primary-foreground shadow hover:bg-primary/90 transition-colors"
+              className="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground shadow hover:bg-primary/90 transition-colors"
             >
               Kunjungi Profil <LinkIcon className="w-4 h-4" />
             </a>

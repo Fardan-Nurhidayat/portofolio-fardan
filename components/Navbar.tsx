@@ -3,18 +3,8 @@
 import * as React from "react";
 import Link from "next/link";
 import { useTheme } from "next-themes";
-import { Sun, Moon, Menu, X, Mail, Phone, MapPin, Link as LinkIcon, Github } from "lucide-react";
-
-const navLinks = [
-  { name: "Beranda", href: "#home" },
-  { name: "Tentang", href: "#about" },
-  { name: "Pengalaman", href: "#experience" },
-  { name: "Proyek", href: "#projects" },
-  { name: "Keterampilan", href: "#skills" },
-  { name: "Pendidikan", href: "#education" },
-  { name: "Sertifikat", href: "#certifications" },
-  { name: "Kontak", href: "#contact" },
-];
+import { Sun, Moon, Menu, X, Mail, Github } from "lucide-react";
+import { navLinks } from "@/lib/data";
 
 export default function Navbar() {
   const { setTheme, theme } = useTheme();
@@ -22,7 +12,7 @@ export default function Navbar() {
   const [isScrolled, setIsScrolled] = React.useState(false);
 
   React.useEffect(() => {
-    const handleScroll = () => setIsScrolled(window.scrollY > 20);
+    const handleScroll = () => setIsScrolled(window.scrollY > 0);
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
@@ -31,11 +21,9 @@ export default function Navbar() {
 
   return (
     <nav
-      className={`
-        fixed z-50 top-0 w-full border-b border-border bg-background/80 backdrop-blur-md
-        transition-all duration-300
-        ${isScrolled ? "shadow-sm" : "transparent"}
-      `}
+      className={`fixed z-50 top-0 w-full border-b border-border bg-background/80 backdrop-blur-md
+        transition-colors duration-300
+        ${isScrolled ? "shadow-sm" : ""}`}
       aria-label="Navigasi utama"
     >
       <div className="flex items-center justify-between px-6 py-4 lg:px-8">
@@ -43,12 +31,12 @@ export default function Navbar() {
           <span className="font-bold text-xl tracking-tight">FN.</span>
         </Link>
 
-        <div className="hidden lg:flex items-center gap-6 text-sm font-medium">
+        <div className="hidden lg:flex items-center gap-8 text-sm font-medium">
           {navLinks.map((link) => (
             <Link
               key={link.name}
               href={link.href}
-              className="hover:text-primary transition-colors"
+              className="text-muted-foreground hover:text-foreground transition-colors"
               onClick={() => setIsOpen(false)}
             >
               {link.name}
@@ -59,13 +47,13 @@ export default function Navbar() {
         <div className="flex items-center gap-4 lg:gap-6">
           <button
             onClick={toggleTheme}
-            className="p-2 rounded-lg hover:bg-accent text-foreground transition-colors"
+            className="p-2 rounded-md hover:bg-accent text-foreground transition-colors"
             aria-label="Ubah tema"
           >
             {theme === "dark" ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
           </button>
           <button
-            className="lg:hidden p-2 rounded-lg hover:bg-accent text-foreground transition-colors"
+            className="lg:hidden p-2 rounded-md hover:bg-accent text-foreground transition-colors"
             onClick={() => setIsOpen(!isOpen)}
             aria-label="Buka menu"
           >
@@ -80,17 +68,25 @@ export default function Navbar() {
             <Link
               key={link.name}
               href={link.href}
-              className="block py-2 hover:text-primary transition-colors"
+              className="block py-2 text-sm hover:text-primary transition-colors"
               onClick={() => setIsOpen(false)}
             >
               {link.name}
             </Link>
           ))}
           <div className="pt-4 border-t flex gap-4">
-            <a href="mailto:fardannurhidayat12@gmail.com" className="flex items-center gap-2 text-sm hover:text-primary transition-colors">
+            <a
+              href="mailto:fardannurhidayat12@gmail.com"
+              className="flex items-center gap-2 text-sm hover:text-primary transition-colors"
+            >
               <Mail className="w-4 h-4" /> Email
             </a>
-            <a href="https://github.com/fardannurhidayat" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm hover:text-primary transition-colors">
+            <a
+              href="https://github.com/fardannurhidayat"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 text-sm hover:text-primary transition-colors"
+            >
               <Github className="w-4 h-4" /> GitHub
             </a>
           </div>
