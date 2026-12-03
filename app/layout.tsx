@@ -6,6 +6,7 @@ import { ThemeProvider } from "@/components/theme-provider";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://fardannurhidayat.my.id"),
   title: {
     template: "%s | Fardan Nurhidayat",
     default: "Fardan Nurhidayat — Full Stack Developer",

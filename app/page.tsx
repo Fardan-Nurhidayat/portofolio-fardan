@@ -8,9 +8,11 @@ import Education from "@/components/sections/Education";
 import Certifications from "@/components/sections/Certifications";
 import FAQ from "@/components/sections/FAQ";
 import Contact from "@/components/sections/Contact";
+import { Metadata } from "next";
 import { site } from "@/lib/data";
 
-export const metadata = {
+export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
   title: `${site.name} — ${site.title}`,
   description: site.description,
   keywords: [
