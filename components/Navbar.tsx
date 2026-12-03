@@ -50,7 +50,12 @@ export default function Navbar() {
             className="p-2 rounded-md hover:bg-accent text-foreground transition-colors"
             aria-label="Ubah tema"
           >
-            {theme === "dark" ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
+            {/* theme === undefined sebelum next-themes mount di klien; treat sebagai dark agar cocok dengan server-rendered HTML */}
+            {theme === "dark" || theme === undefined ? (
+              <Sun className="w-5 h-5" />
+            ) : (
+              <Moon className="w-5 h-5" />
+            )}
           </button>
           <button
             className="lg:hidden p-2 rounded-md hover:bg-accent text-foreground transition-colors"
